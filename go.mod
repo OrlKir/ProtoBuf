@@ -1,4 +1,4 @@
-module Protobuf
+module github.com/OrlKir/ProtoBuf
 
 go 1.24.0
 
